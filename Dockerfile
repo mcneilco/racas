@@ -10,9 +10,7 @@ RUN npm install -g \
     coffeescript@2.5.1 \
     properties@1.2.1 \
     underscore@1.12.0 \
-    underscore-deep-extend@1.1.5 \
     properties-parser@0.3.1 \
-    flat@5.0.2 \
     glob@7.1.6 && \
     rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack
 
